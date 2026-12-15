@@ -2,7 +2,7 @@
 
 **收藏世界，点亮人生 · Collect the world, light up your life.**
 
-V0.1 初始开发版。地点收藏、文件夹、备注、历史打开记录；地图搜索与导航交给 Google Maps / Apple Maps。历史打开不代表实际到访，不读取第三方私有历史。
+正式发布版本：20261216-0726（Australia/Hobart）。地点收藏、文件夹、备注、历史打开记录；地图搜索与导航交给 Google Maps / Apple Maps。历史打开不代表实际到访，不读取第三方私有历史。
 
 ## 通用母版
 - [通用规则本](https://github.com/goldy-apps/goldy-apps.github.io/blob/main/GOLDY-APPS-COMMON-RULES.md)
@@ -10,4 +10,9 @@ V0.1 初始开发版。地点收藏、文件夹、备注、历史打开记录；
 - [中央清单](https://github.com/goldy-apps/goldy-apps.github.io/blob/main/common-code/integration/module-registry.json)
 - [唯一共享加载入口](https://github.com/goldy-apps/english/blob/main/shared/chrome/current/INTEGRATION.md)：`/english/shared/chrome/current/goldy-loader.js`；不复制母版。
 
-开发状态：候选版；未验收、未确认 Pages 部署。地址数据仅本地保存，统一账号与业务同步需分别验证，不能宣称已云端同步。禁止将真实私人地址或账号数据提交至公开仓库。正式品牌图标尚待定稿。
+## 20261216-0726 发布记录
+
+- 基准提交：`19f6e39f6abbec8c772f1c9ae7f04d1a290d60af`。
+- 原样接入定稿 Logo，覆盖品牌表头、首页、浏览器及桌面安装图标；更新双语安装清单及静态资源缓存版本。
+- 保留共享加载入口、账号接入、主题与语言配置、原业务代码及 `goldy.world.data.v1`。地点数据仅保存在本机；账号登录不代表地址已同步。
+- 正式入口：[金耀魔法世界](https://goldy-apps.github.io/world/)。
