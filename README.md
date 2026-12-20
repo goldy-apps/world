@@ -2,7 +2,7 @@
 
 **收藏世界，点亮人生 · Collect the world, light up your life.**
 
-正式发布版本：20261216-0844（Australia/Hobart）。地点收藏、文件夹、备注、历史打开记录；地图搜索与导航交给 Google Maps / Apple Maps。历史打开不代表实际到访，不读取第三方私有历史。
+正式发布版本：20261220-1139（Australia/Hobart）。地点收藏、文件夹、备注、历史打开记录；地图搜索与导航交给 Google Maps / Apple Maps。历史打开不代表实际到访，不读取第三方私有历史。
 
 ## 通用母版
 - [通用规则本](https://github.com/goldy-apps/goldy-apps.github.io/blob/main/GOLDY-APPS-COMMON-RULES.md)
@@ -21,3 +21,9 @@
 
 - 原样使用用户确认的地球 Logo 用于表头和首页；浏览器和桌面安装图标只按比例缩放。
 - 业务代码和存储键不变，保留安装身份。
+
+## 20261220-1139 图标更新
+
+- 使用用户确认的城堡定位针原图（保留完整构图和星空背景），统一网页表头、首页、浏览器及中英文桌面安装图标。
+- 保留应用功能、账号、本地数据和安装身份；不修改其他应用。
+- 回滚基准：a157dbdfcb9fb711976ad879cfc182df9dfe10b5。
